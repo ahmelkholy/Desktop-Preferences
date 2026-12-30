@@ -1,0 +1,66 @@
+{
+  "MY_sublime": {
+    "folder": "preferences/sublime",
+    "purpose": "Sublime Text preferences, themes and shortcuts",
+    "branch": "master",
+    "commit": "b5ffa90a3b1ecdf2e04c75dc314e291a4763c349",
+    "tree": "338a25ced3e6893abd68257ed76d3a2864cb5fe6",
+    "history_only": []
+  },
+  "gInk": {
+    "folder": "preferences/gink",
+    "purpose": "Annotation pens, keyboard shortcuts and display preferences",
+    "branch": "master",
+    "commit": "7c4a18241d58c186884257d746041560ae62acca",
+    "tree": "f9e43439e30a5b2068a7781518a4b13ce93aa24f",
+    "history_only": [
+      "Microsoft.Ink.dll",
+      "changelog.txt",
+      "gInk.exe",
+      "gInk.pdb",
+      "icon_red.ico",
+      "icon_white.ico",
+      "lang/ar.txt",
+      "lang/bn-bd.txt",
+      "lang/cz.txt",
+      "lang/de.txt",
+      "lang/en-us.txt",
+      "lang/es-latam.txt",
+      "lang/fa.txt",
+      "lang/fr.txt",
+      "lang/hu.txt",
+      "lang/id-in.txt",
+      "lang/it.txt",
+      "lang/ja-jp.txt",
+      "lang/kn.txt",
+      "lang/pl.txt",
+      "lang/pt-br.txt",
+      "lang/pt.txt",
+      "lang/ru-ru.txt",
+      "lang/sk.txt",
+      "lang/th.txt",
+      "lang/tr.txt",
+      "lang/zh-cn.txt",
+      "lang/zh-tw.txt",
+      "license.txt",
+      "readme.md"
+    ]
+  },
+  "SumatraPdf": {
+    "folder": "preferences/sumatra",
+    "purpose": "PDF reader preferences",
+    "branch": "master",
+    "commit": "00115639b3e191c8617f7e2a9c9f13fc4f6a6390",
+    "tree": "ac270f1c1a51df813ce4855b4ea885681cf6af00",
+    "history_only": [
+      ".gitattributes",
+      ".gitignore",
+      ".vscode/settings.json",
+      "PdfFilter.dll",
+      "PdfPreview.dll",
+      "README.md",
+      "SumatraPDF.exe",
+      "libmupdf.dll"
+    ]
+  }
+}
